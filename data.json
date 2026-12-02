@@ -237,6 +237,10 @@
     {
       "timestamp": "2026-11-26",
       "message": "以下の新楽曲を追加！\n・「SUNAO」\n　　- さくらみこ\n・「絶対忠誠♡なのなのら！」\n　　- 姫森ルーナ\n・「TAKO∞TAKOVER」\n　　- 一伊那尓栖\n・「Whisper Whisper Whisper」\n　　- シオリ・ノヴェラ\n・「Holiday Dream」\n　　- さくらみこ, 姫森ルーナ, 一伊那尓栖, シオリ・ノヴェラ"
+    },
+    {
+      "timestamp": "2026-12-02",
+      "message": "以下の新楽曲を追加！\n・「HEADSHOT」\n　　- ハコス・ベールズ"
     }
   ],
   "pickupImages": [
@@ -22207,6 +22211,26 @@
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=K18AokpGnBs",
         "digital_distribution": ""
+      },
+      {
+        "id": 100180,
+        "music_title": "HEADSHOT",
+        "read": "HEADSHOT",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100180.png",
+        "length": "1:52",
+        "type": "オリジナル",
+        "artist": "ハコス・ベールズ",
+        "lyrics": "TeddyLoid, Hakos Baelz",
+        "composition": "TeddyLoid, MATZ",
+        "arrangement": "TeddyLoid, MATZ",
+        "copyright": "",
+        "score_rate": "ハコス・ベールズ",
+        "easy": 3,
+        "normal": 10,
+        "hard": 18,
+        "expert": 27,
+        "mv_url": "https://www.youtube.com/watch?v=gcw3FDCFWi8",
+        "digital_distribution": "https://cover.lnk.to/cyLzE4"
       }
     ],
     "globalIcons": {
