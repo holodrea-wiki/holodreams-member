@@ -241,32 +241,28 @@
     {
       "timestamp": "2026-12-02",
       "message": "以下の新楽曲を追加！\n・「HEADSHOT」\n　　- ハコス・ベールズ"
+    },
+    {
+      "timestamp": "2026-12-06",
+      "message": "新イベント「Your Present, Me♡ガチャ」の新メンバー追加！\n・雪花ラミィ［ほろ酔い娘とドキドキパーティ］\n・博衣こより［策士な博士とメロメロパーティ］"
+    },
+    {
+      "timestamp": "2026-12-06",
+      "message": "以下の新楽曲を追加！\n・「無敵☆本気だサバイバー！」\n　　- 雪花ラミィ\n・「乙女よ求めよQ.E.D.（2025 ver.）」\n　　- 博衣こより\n・「Holy Hurry Merry Go Round‼」\n　　- 雪花ラミィ, 博衣こより"
     }
   ],
   "pickupImages": [
     {
-      "id": "10004005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10004005.jpg",
-      "character": "さくらみこ",
-      "alias": "エリートサンタがやってきた！"
+      "id": "10501005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
+      "character": "雪花ラミィ",
+      "alias": "ほろ酔い娘とドキドキパーティ"
     },
     {
-      "id": "10403005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10403005.jpg",
-      "character": "姫森ルーナ",
-      "alias": "輝きのプリンセスシンフォニー"
-    },
-    {
-      "id": "30103005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30103005.jpg",
-      "character": "一伊那尓栖",
-      "alias": "Sweet Snow INAvitation"
-    },
-    {
-      "id": "30301005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30301005.jpg",
-      "character": "シオリ・ノヴェラ",
-      "alias": "キャンドルライトに誘われて"
+      "id": "10603005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg",
+      "character": "博衣こより",
+      "alias": "策士な博士とメロメロパーティ"
     }
   ],
   "allImages": [
@@ -374,7 +370,9 @@
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10004005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10403005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30103005.jpg",
-    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30301005.jpg"
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30301005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg"
   ],
   "copyright": {
     "著作権表示": "当サイトはファン有志による非公式の攻略データサイトです。\nサイト内のゲーム画像・データの著作権は、すべてカバー株式会社および株式会社QualiArtsに帰属します。\n© COVER Corp. / © QualiArts, Inc.",
@@ -1103,6 +1101,7 @@
             "照らすsnow mood！",
             "We are hololive!",
             "火照りを鎮める癒しの一口",
+            "ほろ酔い娘とドキドキパーティ",
             "雪花ラミィ"
           ],
           "message": "「おはらみです、こんらみです」",
@@ -1270,6 +1269,7 @@
             "舞台に響くcute howl",
             "We are hololive!",
             "振り向きざまのaventure",
+            "策士な博士とメロメロパーティ",
             "博衣こより"
           ],
           "message": "「holoXの～頭脳！博衣こよりだよ～！」",
@@ -1995,6 +1995,104 @@
   "holomenTableData": {
     "rows": [
       {
+        "id": 10501005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10501005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10501005.png",
+        "character": "雪花ラミィ",
+        "alias": "ほろ酔い娘とドキドキパーティ",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10501.png",
+        "unit": "ホロライブ 5期生",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "ハッピー",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+        "total_status": 25975,
+        "performance": 10909,
+        "technic": 7845,
+        "sense": 7221,
+        "special-effect": "スコアサポート, スキル発動率",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "11秒間スコアサポート効果130％\nスキル発動率が45％UP",
+        "active-type": "スコアUP",
+        "active-conditions": "高確率, 5期生〇人以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "32秒毎に高確率で11秒間スコアが65％UP\n{5期生}が2人以上でスコアが125％UP",
+        "passive-type": "全パラメータUP",
+        "passive-conditions": "リーダーが〇〇",
+        "passive-target": "自身",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "リーダーが{5期生}で自身の全パラメータが35％UP",
+        "costumeｰname": "スノーメルティング",
+        "costumeｰeffect": "スコアサポート, 全パラメータUP",
+        "costume-conditions": "ハッピータイプ〇人以上",
+        "costume-target": "全員, 5期生〇人",
+        "costumeｰskill": "{ハッピータイプ}4人以上で全員のスコアサポート効果45％\n{ハッピータイプ}4人以上で5期生2人の全パラメータが50％UP",
+        "connect-mass": "5マス効果",
+        "connect-target": "[5マス] 右 ■ 型",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100506.png",
+        "connect_effect": "範囲内のホロメンボード効果を185％UP",
+        "fast_release": "Your Present, Me♡ガチャ",
+        "release_at": 20261206,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10501.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
+        ]
+      },
+      {
+        "id": 10603005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10603005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10603005.png",
+        "character": "博衣こより",
+        "alias": "策士な博士とメロメロパーティ",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10603.png",
+        "unit": "秘密結社holoX",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "キュート",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+        "total_status": 25921,
+        "performance": 6947,
+        "technic": 11146,
+        "sense": 7828,
+        "special-effect": "スコアサポート",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "14秒間スコアサポート効果115％",
+        "active-type": "スコアUP, スコアサポート",
+        "active-conditions": "高確率, holoX〇人以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "28秒毎に高確率で9秒間スコアが110％UP\n{holoX}が2人以上でスコアサポート効果15％",
+        "passive-type": "スコアサポート",
+        "passive-conditions": "リーダーが〇〇",
+        "passive-target": "自身",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "リーダーが{holoX}で自身のスコアサポート効果25％",
+        "costumeｰname": "スイートホリデー",
+        "costumeｰeffect": "テクニックUP",
+        "costume-conditions": "holoX〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{holoX}2人以上で全員のテクニックが135％UP",
+        "connect-mass": "5マス効果",
+        "connect-target": "[5マス] 左 ■ 型",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100505.png",
+        "connect_effect": "範囲内のホロメンボード効果を185％UP",
+        "fast_release": "Your Present, Me♡ガチャ",
+        "release_at": 20261206,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10603.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
+        ]
+      },
+      {
         "id": 10004005,
         "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10004005.jpg",
         "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10004005.png",
@@ -2038,7 +2136,7 @@
         "fast_release": "心舞うクリスマスモーメントガチャ",
         "release_at": 20261126,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10004.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
         ]
@@ -2087,7 +2185,7 @@
         "fast_release": "心舞うクリスマスモーメントガチャ",
         "release_at": 20261126,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10403.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation4.png"
         ]
@@ -2136,7 +2234,7 @@
         "fast_release": "心舞うクリスマスモーメントガチャ",
         "release_at": 20261126,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_30103.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Myth.png"
         ]
@@ -2185,7 +2283,7 @@
         "fast_release": "心舞うクリスマスモーメントガチャ",
         "release_at": 20261126,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_30301.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Advent.png"
         ]
@@ -12534,6 +12632,10 @@
         {
           "id": 4,
           "type": "ユニット〇人以上"
+        },
+        {
+          "id": 5,
+          "type": "リーダー指定"
         }
       ],
       "skill_conditions": [
@@ -12651,6 +12753,11 @@
           "condition": "ReGLOSS〇人以上",
           "condition_type": 4,
           "filter_name": "ReGLOSS"
+        },
+        {
+          "condition": "リーダーが〇〇",
+          "condition_type": 5,
+          "filter_name": "リーダー指定"
         },
         {
           "condition": "なし",
@@ -14583,6 +14690,24 @@
         ],
         "cards": [
           {
+            "id": 10501005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10501005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
+            "alias": "ほろ酔い娘とドキドキパーティ",
+            "character": "雪花ラミィ",
+            "char_id": 10501,
+            "rarity": 5,
+            "release_at": 20261206,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+            "units": [
+              "ホロライブ 5期生"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10501.png"
+          },
+          {
             "id": 10501004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10501004.png",
             "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501004.jpg",
@@ -15080,6 +15205,24 @@
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
         ],
         "cards": [
+          {
+            "id": 10603005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10603005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg",
+            "alias": "策士な博士とメロメロパーティ",
+            "character": "博衣こより",
+            "char_id": 10603,
+            "rarity": 5,
+            "release_at": 20261206,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+            "units": [
+              "秘密結社holoX"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10603.png"
+          },
           {
             "id": 10603004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10603004.png",
@@ -22231,6 +22374,66 @@
         "expert": 27,
         "mv_url": "https://www.youtube.com/watch?v=gcw3FDCFWi8",
         "digital_distribution": "https://cover.lnk.to/cyLzE4"
+      },
+      {
+        "id": 100181,
+        "music_title": "無敵☆本気だサバイバー！",
+        "read": "むてき☆ほんきさばいばー！",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100181.png",
+        "length": "2:14",
+        "type": "オリジナル",
+        "artist": "雪花ラミィ",
+        "lyrics": "石田秀登",
+        "composition": "石田秀登",
+        "arrangement": "石田秀登",
+        "copyright": "",
+        "score_rate": "雪花ラミィ",
+        "easy": 5,
+        "normal": 11,
+        "hard": 19,
+        "expert": 26,
+        "mv_url": "https://www.youtube.com/watch?v=zKIUH_kVVe8",
+        "digital_distribution": "https://cover.lnk.to/8He7kg"
+      },
+      {
+        "id": 100182,
+        "music_title": "乙女よ求めよQ.E.D.（2025 ver.）",
+        "read": "おとめよもとめよQ.E.D.（2025 ver.）",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100182.png",
+        "length": "2:23",
+        "type": "オリジナル",
+        "artist": "博衣こより",
+        "lyrics": "ナナホシ管弦楽団",
+        "composition": "岩見 陸",
+        "arrangement": "ナナホシ管弦楽団",
+        "copyright": "",
+        "score_rate": "博衣こより",
+        "easy": 5,
+        "normal": 12,
+        "hard": 19,
+        "expert": 27,
+        "mv_url": "https://www.youtube.com/watch?v=65GSgToeStU",
+        "digital_distribution": "https://cover.lnk.to/GirlsseeksQED"
+      },
+      {
+        "id": 100183,
+        "music_title": "Holy Hurry Merry Go Round‼",
+        "read": "Holy Hurry Merry Go Round‼",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100183.png",
+        "length": "1:46",
+        "type": "オリジナル",
+        "artist": "雪花ラミィ, 博衣こより",
+        "lyrics": "ナナホシ管弦楽団",
+        "composition": "岩見 陸",
+        "arrangement": "ナナホシ管弦楽団",
+        "copyright": "",
+        "score_rate": "雪花ラミィ, 博衣こより",
+        "easy": 5,
+        "normal": 10,
+        "hard": 19,
+        "expert": 26,
+        "mv_url": "https://www.youtube.com/watch?v=rdGK1zm-PFk",
+        "digital_distribution": ""
       }
     ],
     "globalIcons": {
