@@ -249,6 +249,10 @@
     {
       "timestamp": "2026-12-06",
       "message": "以下の新楽曲を追加！\n・「無敵☆本気だサバイバー！」\n　　- 雪花ラミィ\n・「乙女よ求めよQ.E.D.（2025 ver.）」\n　　- 博衣こより\n・「Holy Hurry Merry Go Round‼」\n　　- 雪花ラミィ, 博衣こより"
+    },
+    {
+      "timestamp": "2026-12-12",
+      "message": "以下の新楽曲を追加！\n・「Oh! Asmara」\n　　- こぼ・かなえる"
     }
   ],
   "pickupImages": [
@@ -22434,6 +22438,26 @@
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=rdGK1zm-PFk",
         "digital_distribution": ""
+      },
+      {
+        "id": 100184,
+        "music_title": "Oh! Asmara",
+        "read": "Oh! Asmara",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100184.png",
+        "length": "2:13",
+        "type": "オリジナル",
+        "artist": "こぼ・かなえる",
+        "lyrics": "Kobo Kanaeru",
+        "composition": "Kobo Kanaeru",
+        "arrangement": "Erikson Jayanto",
+        "copyright": "",
+        "score_rate": "こぼ・かなえる",
+        "easy": 1,
+        "normal": 9,
+        "hard": 15,
+        "expert": 23,
+        "mv_url": "https://www.youtube.com/watch?v=DR43SQx8Ybc",
+        "digital_distribution": "https://cover.lnk.to/OhAsmara"
       }
     ],
     "globalIcons": {
