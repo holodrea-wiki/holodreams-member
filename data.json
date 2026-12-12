@@ -253,6 +253,10 @@
     {
       "timestamp": "2026-12-12",
       "message": "以下の新楽曲を追加！\n・「Oh! Asmara」\n　　- こぼ・かなえる"
+    },
+    {
+      "timestamp": "2026-12-13",
+      "message": "以下の新楽曲を追加！\n・「かわ世」\n　　- 百鬼あやめ"
     }
   ],
   "pickupImages": [
@@ -22458,6 +22462,26 @@
         "expert": 23,
         "mv_url": "https://www.youtube.com/watch?v=DR43SQx8Ybc",
         "digital_distribution": "https://cover.lnk.to/OhAsmara"
+      },
+      {
+        "id": 100185,
+        "music_title": "かわ世",
+        "read": "かわよ",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100185.png",
+        "length": "2:24",
+        "type": "オリジナル",
+        "artist": "百鬼あやめ",
+        "lyrics": "ナユタン星人",
+        "composition": "ナユタン星人",
+        "arrangement": "ナユタン星人",
+        "copyright": "",
+        "score_rate": "百鬼あやめ",
+        "easy": 6,
+        "normal": 14,
+        "hard": 19,
+        "expert": 27,
+        "mv_url": "",
+        "digital_distribution": "https://cover.lnk.to/Kawayo"
       }
     ],
     "globalIcons": {
