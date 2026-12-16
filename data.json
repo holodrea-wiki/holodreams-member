@@ -257,20 +257,40 @@
     {
       "timestamp": "2026-12-13",
       "message": "以下の新楽曲を追加！\n・「かわ世」\n　　- 百鬼あやめ"
+    },
+    {
+      "timestamp": "2026-12-16",
+      "message": "新イベント「輝く☆Illuminated Holidayガチャ」の新メンバー追加！\n・大空スバル［回れ☆Ducky Merry-Go-Round］\n・ハコス・ベールズ［常夏のサニーセレブレーション］\n・尾丸ポルカ［きらめく星を背に受けて］\n・一条莉々華［Dazzling Private Meeting］"
+    },
+    {
+      "timestamp": "2026-12-16",
+      "message": "以下の新楽曲を追加！\n・「Bloomin’」\n　　- 大空スバル"
     }
   ],
   "pickupImages": [
     {
-      "id": "10501005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
-      "character": "雪花ラミィ",
-      "alias": "ほろ酔い娘とドキドキパーティ"
+      "id": "10203005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
+      "character": "大空スバル",
+      "alias": "回れ☆Ducky Merry-Go-Round"
     },
     {
-      "id": "10603005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg",
-      "character": "博衣こより",
-      "alias": "策士な博士とメロメロパーティ"
+      "id": "10504005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
+      "character": "尾丸ポルカ",
+      "alias": "きらめく星を背に受けて"
+    },
+    {
+      "id": "30203005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
+      "character": "ハコス・ベールズ",
+      "alias": "常夏のサニーセレブレーション"
+    },
+    {
+      "id": "40102005",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg",
+      "character": "一条莉々華",
+      "alias": "Dazzling Private Meeting"
     }
   ],
   "allImages": [
@@ -380,7 +400,11 @@
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30103005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30301005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
-    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg"
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10603005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg"
   ],
   "copyright": {
     "著作権表示": "当サイトはファン有志による非公式の攻略データサイトです。\nサイト内のゲーム画像・データの著作権は、すべてカバー株式会社および株式会社QualiArtsに帰属します。\n© COVER Corp. / © QualiArts, Inc.",
@@ -766,6 +790,7 @@
             "心照らすActive Live",
             "We are hololive!",
             "Energeticスプラッシュ！",
+            "回れ☆Ducky Merry-Go-Round",
             "大空スバル"
           ],
           "message": "「ちわーす！ホロライブ2期生大空スバルっス！！」",
@@ -1188,6 +1213,7 @@
             "パーティーハード全開LIVE",
             "We are hololive!",
             "幸せ分け合うMeat For You",
+            "きらめく星を背に受けて",
             "尾丸ポルカ"
           ],
           "message": "「ポルカおるか？おるよ～！」",
@@ -1729,6 +1755,7 @@
             "Let's dance more！",
             "We are hololive!",
             "これがボクのイチオシ！",
+            "常夏のサニーセレブレーション",
             "ハコス・ベールズ"
           ],
           "message": "「WAZZUP!! 皆の世界的ネズミアイドル——ハコス・ベールズです！」",
@@ -1928,6 +1955,7 @@
             "ずっきゅんばっきゅんLIVE♡",
             "We are hololive!",
             "夏夜を彩るBrilliant Smile",
+            "Dazzling Private Meeting",
             "一条莉々華",
             "深夜にひと息",
             "CEOの限界飯"
@@ -2003,6 +2031,202 @@
   "holomenTableData": {
     "rows": [
       {
+        "id": 10203005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10203005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10203005.png",
+        "character": "大空スバル",
+        "alias": "回れ☆Ducky Merry-Go-Round",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10203.png",
+        "unit": "ホロライブ 2期生",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "ハッピー",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+        "total_status": 25921,
+        "performance": 7828,
+        "technic": 11146,
+        "sense": 6947,
+        "special-effect": "スコアサポート, スキル発動率",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "11秒間スコアサポート効果130％\nスキル発動率が45％UP",
+        "active-type": "スコアUP",
+        "active-conditions": "高確率, ハッピータイプ〇人以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "{ハッピータイプ}2人以上で発動\n31秒毎に高確率で10秒間スコアが130％UP",
+        "passive-type": "スコアサポート",
+        "passive-conditions": "ハッピータイプ〇人以上",
+        "passive-target": "自身",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{ハッピータイプ}3人以上で自身のスコアサポート効果24％",
+        "costumeｰname": "もふもふクワッとダック",
+        "costumeｰeffect": "テクニックUP",
+        "costume-conditions": "ハッピータイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{ハッピータイプ}3人以上で全員のテクニックが135％UP",
+        "connect-mass": "5マス効果",
+        "connect-target": "[5マス] 下 ╋ 型",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100502.png",
+        "connect_effect": "範囲内のホロメンボード効果を200％UP",
+        "fast_release": "輝く☆Illuminated Holidayガチャ",
+        "release_at": 20261216,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10203.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation2.png"
+        ]
+      },
+      {
+        "id": 10504005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10504005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10504005.png",
+        "character": "尾丸ポルカ",
+        "alias": "きらめく星を背に受けて",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10504.png",
+        "unit": "ホロライブ 5期生",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "キュート",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+        "total_status": 25921,
+        "performance": 11146,
+        "technic": 6947,
+        "sense": 7828,
+        "special-effect": "スコアサポート",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "14秒間スコアサポート効果115％",
+        "active-type": "スコアUP, スコアサポート",
+        "active-conditions": "中確率, 5期生〇人以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "17秒毎に中確率で6秒間スコアが105％UP\n{5期生}が2人以上でスコアサポート効果15％",
+        "passive-type": "パフォーマンスUP",
+        "passive-conditions": "5期生〇人以上",
+        "passive-target": "5期生〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "リーダーが{5期生}で{5期生}2人のパフォーマンスが50％UP",
+        "costumeｰname": "ゆるもふコンフォート",
+        "costumeｰeffect": "パフォーマンスUP",
+        "costume-conditions": "5期生〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{5期生}が2人以上で全員のパフォーマンスが135％UP",
+        "connect-mass": "3マス効果",
+        "connect-target": "[3マス] 下3マス",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100301.png",
+        "connect_effect": "範囲内のホロメンボード効果を270％UP",
+        "fast_release": "輝く☆Illuminated Holidayガチャ",
+        "release_at": 20261216,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10504.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
+        ]
+      },
+      {
+        "id": 30203005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_30203005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_30203005.png",
+        "character": "ハコス・ベールズ",
+        "alias": "常夏のサニーセレブレーション",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_30203.png",
+        "unit": "ホロライブEN Promise",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "キュート",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+        "total_status": 25867,
+        "performance": 6803,
+        "technic": 11381,
+        "sense": 7683,
+        "special-effect": "スコアサポート",
+        "special-conditions": "キュートタイプ〇人以上",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "12秒間スコアサポート効果70％\n{キュートタイプ}3人以上でスコアサポート効果145％",
+        "active-type": "スコアUP",
+        "active-conditions": "高確率, コンボ〇以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "27秒毎に高確率で9秒間スコアが60％UP\n40コンボ以上でスコアが125％UP",
+        "passive-type": "テクニックUP",
+        "passive-conditions": "キュートタイプ〇人以上",
+        "passive-target": "キュートタイプ〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{キュートタイプ}3人以上で{キュートタイプ}2人のパフォーマンスが45％UP",
+        "costumeｰname": "ウキウキDecorated Tree",
+        "costumeｰeffect": "スコアサポート, テクニックUP",
+        "costume-conditions": "キュートタイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{キュートタイプ}3人以上で全員のテクニックが85％UP\n{キュートタイプ}3人以上で全員のスコアサポート効果25％",
+        "connect-mass": "3マス効果",
+        "connect-target": "[3マス] 上3マス",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100304.png",
+        "connect_effect": "範囲内のホロメンボード効果を250％UP",
+        "fast_release": "輝く☆Illuminated Holidayガチャ",
+        "release_at": 20261216,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_30203.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Promise.png"
+        ]
+      },
+      {
+        "id": 40102005,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_40102005.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_40102005.png",
+        "character": "一条莉々華",
+        "alias": "Dazzling Private Meeting",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_40102.png",
+        "unit": "DEV_IS ReGLOSS",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "ピュア",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_pure.png",
+        "total_status": 26031,
+        "performance": 7991,
+        "technic": 7367,
+        "sense": 10673,
+        "special-effect": "スコアサポート",
+        "special-conditions": "コンボ〇以上",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "10秒間スコアサポート効果85％\n100コンボ以上でスコアサポート効果175％",
+        "active-type": "スコアUP",
+        "active-conditions": "高確率, ピュアタイプ〇人以上",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "{ピュアタイプ}2人以上で発動\n23秒毎に高確率で8秒間スコアが120％UP",
+        "passive-type": "センスUP, スキル発動率",
+        "passive-conditions": "ピュアタイプ〇人以上",
+        "passive-target": "ピュアタイプ〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{ピュアタイプ}3人以上で{ピュアタイプ}2人のスキル発動率が19％UP\n{ピュアタイプ}3人以上で{ピュアタイプ}2人のセンスが17％UP",
+        "costumeｰname": "マチュアジーニアス",
+        "costumeｰeffect": "スコアサポート",
+        "costume-conditions": "ピュアタイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{ピュアタイプ}2人以上で全員のスコアサポート効果65％",
+        "connect-mass": "8マス効果",
+        "connect-target": "[8マス] 十字",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100803.png",
+        "connect_effect": "範囲内のホロメンボード効果を125％UP",
+        "fast_release": "輝く☆Illuminated Holidayガチャ",
+        "release_at": 20261216,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_40102.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_ReGLOSS.png"
+        ]
+      },
+      {
         "id": 10501005,
         "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10501005.jpg",
         "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10501005.png",
@@ -2046,7 +2270,7 @@
         "fast_release": "Your Present, Me♡ガチャ",
         "release_at": 20261206,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10501.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
         ]
@@ -2095,7 +2319,7 @@
         "fast_release": "Your Present, Me♡ガチャ",
         "release_at": 20261206,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10603.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
         ]
@@ -13767,6 +13991,24 @@
         ],
         "cards": [
           {
+            "id": 10203005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10203005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
+            "alias": "回れ☆Ducky Merry-Go-Round",
+            "character": "大空スバル",
+            "char_id": 10203,
+            "rarity": 5,
+            "release_at": 20261216,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+            "units": [
+              "ホロライブ 2期生"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation2.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10203.png"
+          },
+          {
             "id": 10203004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10203004.png",
             "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203004.jpg",
@@ -14964,6 +15206,24 @@
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
         ],
         "cards": [
+          {
+            "id": 10504005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10504005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
+            "alias": "きらめく星を背に受けて",
+            "character": "尾丸ポルカ",
+            "char_id": 10504,
+            "rarity": 5,
+            "release_at": 20261216,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+            "units": [
+              "ホロライブ 5期生"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10504.png"
+          },
           {
             "id": 10504004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10504004.png",
@@ -16524,6 +16784,24 @@
         ],
         "cards": [
           {
+            "id": 30203005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_30203005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
+            "alias": "常夏のサニーセレブレーション",
+            "character": "ハコス・ベールズ",
+            "char_id": 30203,
+            "rarity": 5,
+            "release_at": 20261216,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+            "units": [
+              "ホロライブEN Promise"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Promise.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_30203.png"
+          },
+          {
             "id": 30203004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_30203004.png",
             "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203004.jpg",
@@ -17122,6 +17400,24 @@
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_ReGLOSS.png"
         ],
         "cards": [
+          {
+            "id": 40102005,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_40102005.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg",
+            "alias": "Dazzling Private Meeting",
+            "character": "一条莉々華",
+            "char_id": 40102,
+            "rarity": 5,
+            "release_at": 20261216,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_pure.png",
+            "units": [
+              "DEV_IS ReGLOSS"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_ReGLOSS.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_40102.png"
+          },
           {
             "id": 40102004,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_40102004.png",
@@ -22482,6 +22778,26 @@
         "expert": 27,
         "mv_url": "",
         "digital_distribution": "https://cover.lnk.to/Kawayo"
+      },
+      {
+        "id": 100186,
+        "music_title": "Bloomin’",
+        "read": "Bloomin’",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100186.png",
+        "length": "1:42",
+        "type": "オリジナル",
+        "artist": "大空スバル",
+        "lyrics": "Rei Kiseki",
+        "composition": "Yusuke Koshiro",
+        "arrangement": "Yusuke Koshiro",
+        "copyright": "",
+        "score_rate": "大空スバル",
+        "easy": 4,
+        "normal": 10,
+        "hard": 20,
+        "expert": 26,
+        "mv_url": "https://www.youtube.com/watch?v=gEh6yfGcnsQ",
+        "digital_distribution": ""
       }
     ],
     "globalIcons": {
