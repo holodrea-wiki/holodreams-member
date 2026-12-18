@@ -269,6 +269,10 @@
     {
       "timestamp": "2026-12-16",
       "message": "以下の新楽曲を追加！\n・「ハートにピース」\n　　- 鷹嶺ルイ"
+    },
+    {
+      "timestamp": "2026-12-18",
+      "message": "以下の新楽曲を追加！\n・「NEVERLAND」\n　　- ハコス・ベールズ"
     }
   ],
   "pickupImages": [
@@ -22822,6 +22826,26 @@
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=f2bhTJqNwCk&list=RDf2bhTJqNwCk&start_radio=1",
         "digital_distribution": "https://cover.lnk.to/aefbap"
+      },
+      {
+        "id": 100188,
+        "music_title": "NEVERLAND",
+        "read": "NEVERLAND",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100188.png",
+        "length": "1:58",
+        "type": "オリジナル",
+        "artist": "ハコス・ベールズ",
+        "lyrics": "Hakos Baelz",
+        "composition": "本多友紀（EverNest）",
+        "arrangement": "傳田有矢（EverNest）",
+        "copyright": "",
+        "score_rate": "ハコス・ベールズ",
+        "easy": 7,
+        "normal": 15,
+        "hard": 23,
+        "expert": 28,
+        "mv_url": "https://www.youtube.com/watch?v=DQK5686ju5I",
+        "digital_distribution": ""
       }
     ],
     "globalIcons": {
