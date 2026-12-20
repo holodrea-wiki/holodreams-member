@@ -273,6 +273,10 @@
     {
       "timestamp": "2026-12-18",
       "message": "以下の新楽曲を追加！\n・「NEVERLAND」\n　　- ハコス・ベールズ"
+    },
+    {
+      "timestamp": "2026-12-20",
+      "message": "以下の新楽曲を追加！\n・「ウィンターマジック」\n　　- 尾丸ポルカ"
     }
   ],
   "pickupImages": [
@@ -22845,6 +22849,26 @@
         "hard": 23,
         "expert": 28,
         "mv_url": "https://www.youtube.com/watch?v=DQK5686ju5I",
+        "digital_distribution": ""
+      },
+      {
+        "id": 100189,
+        "music_title": "ウィンターマジック",
+        "read": "うぃんたーまじっく",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100189.png",
+        "length": "2:23",
+        "type": "オリジナル",
+        "artist": "尾丸ポルカ",
+        "lyrics": "本多友紀（EverNest）",
+        "composition": "本多友紀（EverNest）",
+        "arrangement": "水野谷怜",
+        "copyright": "",
+        "score_rate": "尾丸ポルカ",
+        "easy": 3,
+        "normal": 10,
+        "hard": 18,
+        "expert": 25,
+        "mv_url": "https://www.youtube.com/watch?v=pmsbKKBT2zQ",
         "digital_distribution": ""
       }
     ],
