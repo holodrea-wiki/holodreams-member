@@ -277,6 +277,14 @@
     {
       "timestamp": "2026-12-20",
       "message": "以下の新楽曲を追加！\n・「ウィンターマジック」\n　　- 尾丸ポルカ"
+    },
+    {
+      "timestamp": "2026-12-22",
+      "message": "以下の新楽曲を追加！\n・「Bloom Again」\n　　- 一条莉々華"
+    },
+    {
+      "timestamp": "2026-12-23",
+      "message": "以下の新楽曲を追加！\n・「VOICE」\n　　- 博衣こより"
     }
   ],
   "pickupImages": [
@@ -22870,6 +22878,46 @@
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=pmsbKKBT2zQ",
         "digital_distribution": ""
+      },
+      {
+        "id": 100190,
+        "music_title": "Bloom Again",
+        "read": "Bloom Again",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100190.png",
+        "length": "2:13",
+        "type": "オリジナル",
+        "artist": "一条莉々華",
+        "lyrics": "馬場龍樹",
+        "composition": "馬場龍樹, 吉村隆行",
+        "arrangement": "吉村隆行",
+        "copyright": "",
+        "score_rate": "一条莉々華",
+        "easy": 6,
+        "normal": 12,
+        "hard": 18,
+        "expert": 27,
+        "mv_url": "https://www.youtube.com/watch?v=6QcMp9TUQ_Q",
+        "digital_distribution": ""
+      },
+      {
+        "id": 100191,
+        "music_title": "VOICE",
+        "read": "VOICE",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100191.png",
+        "length": "2:06",
+        "type": "オリジナル",
+        "artist": "博衣こより",
+        "lyrics": "小池竜暉",
+        "composition": "小池竜暉",
+        "arrangement": "小池竜暉, 熊谷主毅",
+        "copyright": "",
+        "score_rate": "博衣こより",
+        "easy": 5,
+        "normal": 12,
+        "hard": 19,
+        "expert": 26,
+        "mv_url": "https://www.youtube.com/watch?v=UsENQU490vs",
+        "digital_distribution": "https://cover.lnk.to/ChemicalSpark"
       }
     ],
     "globalIcons": {
