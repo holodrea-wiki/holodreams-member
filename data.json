@@ -285,32 +285,38 @@
     {
       "timestamp": "2026-12-23",
       "message": "以下の新楽曲を追加！\n・「VOICE」\n　　- 博衣こより"
+    },
+    {
+      "timestamp": "2026-12-26",
+      "message": "新イベント「歌って踊って♪Dreaming Idolガチャ」の新メンバー追加！\n・ときのそら［一緒に夢へと駆け抜けて］\n・AZKi［心溶かす安らぎの歌姫］\n・風真いろは［笑顔届けるいろどりステップ］"
+    },
+    {
+      "timestamp": "2026-12-26",
+      "message": "以下の新楽曲を追加！\n・「Dancing Reed」\n　　- ときのそら\n・「フェリシア」\n　　- AZKi\n・「魔法少女まじかる☆ござる」\n　　- 風真いろは\n・「花言葉」\n　　- ときのそら, AZKi, 風真いろは"
+    },
+    {
+      "timestamp": "2026-12-26",
+      "message": "オリジナル楽曲の購入ページをリンク更新"
     }
   ],
   "pickupImages": [
     {
-      "id": "10203005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
-      "character": "大空スバル",
-      "alias": "回れ☆Ducky Merry-Go-Round"
+      "id": "10001004",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10001004.jpg",
+      "character": "ときのそら",
+      "alias": "一緒に夢へと駆け抜けて"
     },
     {
-      "id": "10504005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
-      "character": "尾丸ポルカ",
-      "alias": "きらめく星を背に受けて"
+      "id": "10003004",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10003004.jpg",
+      "character": "AZKi",
+      "alias": "心溶かす安らぎの歌姫"
     },
     {
-      "id": "30203005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
-      "character": "ハコス・ベールズ",
-      "alias": "常夏のサニーセレブレーション"
-    },
-    {
-      "id": "40102005",
-      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg",
-      "character": "一条莉々華",
-      "alias": "Dazzling Private Meeting"
+      "id": "10604004",
+      "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10604004.jpg",
+      "character": "風真いろは",
+      "alias": "笑顔届けるいろどりステップ"
     }
   ],
   "allImages": [
@@ -424,7 +430,10 @@
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10504005.jpg",
     "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_30203005.jpg",
-    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg"
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_40102005.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10001004.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10003004.jpg",
+    "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10604004.jpg"
   ],
   "copyright": {
     "著作権表示": "当サイトはファン有志による非公式の攻略データサイトです。\nサイト内のゲーム画像・データの著作権は、すべてカバー株式会社および株式会社QualiArtsに帰属します。\n© COVER Corp. / © QualiArts, Inc.",
@@ -508,6 +517,7 @@
             "ひたむきに描く虹のうた",
             "空まで届け！まっすぐな歌声",
             "We are hololive!",
+            "一緒に夢へと駆け抜けて",
             "ときのそら"
           ],
           "message": "「そらとものみんなー！元気ー？ときのそらです！」",
@@ -559,6 +569,7 @@
             "咲き誇る一途な花",
             "やわらかな旋律に乗せて",
             "We are hololive!",
+            "心溶かす安らぎの歌姫",
             "AZKi"
           ],
           "message": "「Virtual Diva AZKi 仮想世界の歌姫！音楽と歌うことが大好き！」",
@@ -1349,6 +1360,7 @@
             "ちくりんジャキン！と一刀両断",
             "ステージで放つ！修行の成果",
             "We are hololive!",
+            "笑顔届けるいろどりステップ",
             "風真いろは"
           ],
           "message": "「holoXの用心棒、侍の風真いろはでござる」",
@@ -2051,6 +2063,153 @@
   "holomenTableData": {
     "rows": [
       {
+        "id": 10001004,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10001004.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10001004.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10001004.png",
+        "character": "ときのそら",
+        "alias": "一緒に夢へと駆け抜けて",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10001.png",
+        "unit": "ホロライブ 0期生",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "ハッピー",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+        "total_status": 25867,
+        "performance": 6803,
+        "technic": 11381,
+        "sense": 7683,
+        "special-effect": "スコアサポート",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "14秒間スコアサポート効果115％",
+        "active-type": "スコアUP",
+        "active-conditions": "高確率",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "26秒毎に高確率で9秒間スコアが115％UP",
+        "passive-type": "テクニックUP",
+        "passive-conditions": "ハッピータイプ〇人以上",
+        "passive-target": "ハッピータイプ〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{ハッピータイプ}2人以上で{ハッピータイプ}2人のテクニックが43％UP",
+        "costumeｰname": "ラベンダーアマービレ",
+        "costumeｰeffect": "テクニックUP",
+        "costume-conditions": "ハッピータイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{ハッピータイプ}2人以上で全員のテクニックが130％UP",
+        "connect-mass": "5マス効果",
+        "connect-target": "[5マス] 左 ■ 型",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100505.png",
+        "connect_effect": "範囲内のホロメンボード効果を185％UP",
+        "fast_release": "歌って踊って♪Dreaming Idolガチャ",
+        "release_at": 20261226,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10001.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
+        ]
+      },
+      {
+        "id": 10003004,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10003004.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10003004.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10003004.png",
+        "character": "AZKi",
+        "alias": "心溶かす安らぎの歌姫",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10003.png",
+        "unit": "ホロライブ 0期生",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "キュート",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+        "total_status": 25921,
+        "performance": 7828,
+        "technic": 11146,
+        "sense": 6947,
+        "special-effect": "スコアサポート",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "12秒間スコアサポート効果135％",
+        "active-type": "スコアUP",
+        "active-conditions": "中確率",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "20秒毎に中確率で7秒間スコアが120％UP",
+        "passive-type": "スコアサポート",
+        "passive-conditions": "なし",
+        "passive-target": "キュートタイプ〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{キュートタイプ}2人のスコアサポート効果11％",
+        "costumeｰname": "ラベンダーエレガンテ",
+        "costumeｰeffect": "スコアサポート, テクニックUP",
+        "costume-conditions": "キュートタイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{キュートタイプ}2人以上で全員のテクニックが80％UP\n{キュートタイプ}2人以上で全員のスコアサポート効果25％",
+        "connect-mass": "5マス効果",
+        "connect-target": "[5マス] 右 ■ 型",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100506.png",
+        "connect_effect": "範囲内のホロメンボード効果を185％UP",
+        "fast_release": "歌って踊って♪Dreaming Idolガチャ",
+        "release_at": 20261226,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10003.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
+        ]
+      },
+      {
+        "id": 10604004,
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10604004.jpg",
+        "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10604004.png",
+        "costume_icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/costumeIcon/costumeIcon_10604004.png",
+        "character": "風真いろは",
+        "alias": "笑顔届けるいろどりステップ",
+        "name_plate_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplatePc/namePlate_pc_10604.png",
+        "unit": "秘密結社holoX",
+        "rarity": 5,
+        "rarity-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/rarity5.png",
+        "type": "ピュア",
+        "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_pure.png",
+        "total_status": 25867,
+        "performance": 11381,
+        "technic": 7683,
+        "sense": 6803,
+        "special-effect": "スコアサポート",
+        "special-conditions": "なし",
+        "special-target": "全員",
+        "special-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_special.png",
+        "special-skill": "11秒間スコアサポート効果145％",
+        "active-type": "スコアUP",
+        "active-conditions": "中確率",
+        "active-target": "全員",
+        "active-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_active.png",
+        "active-skill": "22秒毎に中確率で8秒間スコアが115％UP",
+        "passive-type": "スコアサポート",
+        "passive-conditions": "なし",
+        "passive-target": "ピュアタイプ〇人",
+        "passive-icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/skill_passive.png",
+        "passive-skill": "{ピュアタイプ}2人のスコアサポート効果11％",
+        "costumeｰname": "ラベンダーレッジェーロ",
+        "costumeｰeffect": "パフォーマンスUP",
+        "costume-conditions": "ピュアタイプ〇人以上",
+        "costume-target": "全員",
+        "costumeｰskill": "{ピュアタイプ}2人以上で全員のパフォーマンスが130％UP",
+        "connect-mass": "8マス効果",
+        "connect-target": "[8マス] 十字",
+        "connect-target_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/connectEffect/connectEffect_100803.png",
+        "connect_effect": "範囲内のホロメンボード効果を125％UP",
+        "fast_release": "歌って踊って♪Dreaming Idolガチャ",
+        "release_at": 20261226,
+        "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10604.png",
+        "pickup": true,
+        "unit_tag_urls": [
+          "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
+        ]
+      },
+      {
         "id": 10203005,
         "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10203005.jpg",
         "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10203005.png",
@@ -2094,7 +2253,7 @@
         "fast_release": "輝く☆Illuminated Holidayガチャ",
         "release_at": 20261216,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10203.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation2.png"
         ]
@@ -2143,7 +2302,7 @@
         "fast_release": "輝く☆Illuminated Holidayガチャ",
         "release_at": 20261216,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10504.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation5.png"
         ]
@@ -2192,7 +2351,7 @@
         "fast_release": "輝く☆Illuminated Holidayガチャ",
         "release_at": 20261216,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_30203.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Promise.png"
         ]
@@ -2241,7 +2400,7 @@
         "fast_release": "輝く☆Illuminated Holidayガチャ",
         "release_at": 20261216,
         "mobile_name_plate": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_40102.png",
-        "pickup": true,
+        "pickup": false,
         "unit_tag_urls": [
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_ReGLOSS.png"
         ]
@@ -13143,6 +13302,24 @@
         ],
         "cards": [
           {
+            "id": 10001004,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10001004.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10001004.jpg",
+            "alias": "一緒に夢へと駆け抜けて",
+            "character": "ときのそら",
+            "char_id": 10001,
+            "rarity": 5,
+            "release_at": 20261226,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_happy.png",
+            "units": [
+              "ホロライブ 0期生"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10001.png"
+          },
+          {
             "id": 10001001,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10001001.png",
             "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10001001.jpg",
@@ -13290,6 +13467,24 @@
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
         ],
         "cards": [
+          {
+            "id": 10003004,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10003004.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10003004.jpg",
+            "alias": "心溶かす安らぎの歌姫",
+            "character": "AZKi",
+            "char_id": 10003,
+            "rarity": 5,
+            "release_at": 20261226,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_cute.png",
+            "units": [
+              "ホロライブ 0期生"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_Generation0.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10003.png"
+          },
           {
             "id": 10003001,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10003001.png",
@@ -15594,6 +15789,24 @@
           "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
         ],
         "cards": [
+          {
+            "id": 10604004,
+            "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10604004.png",
+            "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberCard/memberCard_10604004.jpg",
+            "alias": "笑顔届けるいろどりステップ",
+            "character": "風真いろは",
+            "char_id": 10604,
+            "rarity": 5,
+            "release_at": 20261226,
+            "type_url": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/globalIcon/type_pure.png",
+            "units": [
+              "秘密結社holoX"
+            ],
+            "unit_tag_urls": [
+              "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/Tag/unit_holoX.png"
+            ],
+            "name_plate_bg": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/namePlate/nameplateMobile/namePlate_mobile_10604.png"
+          },
           {
             "id": 10604001,
             "icon": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/member/memberIcon/memberIcon_10604001.png",
@@ -21437,7 +21650,7 @@
         "hard": 16,
         "expert": 23,
         "mv_url": "https://www.youtube.com/watch?v=kuas99zAtNM",
-        "digital_distribution": ""
+        "digital_distribution": "https://lnk.to/mc_nb"
       },
       {
         "id": 100121,
@@ -21717,7 +21930,7 @@
         "hard": 17,
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=6iWKB-Tq8aA",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/LBnUbj"
       },
       {
         "id": 100135,
@@ -21777,7 +21990,7 @@
         "hard": 24,
         "expert": 29,
         "mv_url": "https://www.youtube.com/watch?v=8ncXOgv_m34",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/Owt2Gu"
       },
       {
         "id": 100138,
@@ -21797,7 +22010,7 @@
         "hard": 17,
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=yWIVS0s7i8c",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/J0qj7n"
       },
       {
         "id": 100139,
@@ -21817,7 +22030,7 @@
         "hard": 24,
         "expert": 29,
         "mv_url": "https://www.youtube.com/watch?v=3iTM2nBOc1k",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/SETNvy"
       },
       {
         "id": 100140,
@@ -21837,7 +22050,7 @@
         "hard": 19,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=xdtU2P4jzF0",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/pmcvoj"
       },
       {
         "id": 100141,
@@ -21957,7 +22170,7 @@
         "hard": 19,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=11VKhxkxlDs",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/IOpsYM"
       },
       {
         "id": 100146,
@@ -22117,7 +22330,7 @@
         "hard": 18,
         "expert": 27,
         "mv_url": "https://www.youtube.com/watch?v=ylpBsZ0jHZc&list=RDylpBsZ0jHZc&start_radio=1",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/VngbL1"
       },
       {
         "id": 100153,
@@ -22137,7 +22350,7 @@
         "hard": 17,
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=8On-I5qQeLw",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/JM5Cp7"
       },
       {
         "id": 100154,
@@ -22157,7 +22370,7 @@
         "hard": 18,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=BtpR74RBESc&list=RDBtpR74RBESc&start_radio=1",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/IKoj8R"
       },
       {
         "id": 100155,
@@ -22177,7 +22390,7 @@
         "hard": 23,
         "expert": 28,
         "mv_url": "https://www.youtube.com/watch?v=7CM4ZbyrafQ",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/fzquHv"
       },
       {
         "id": 100156,
@@ -22237,7 +22450,7 @@
         "hard": 16,
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=WLMlYZdynxE",
-        "digital_distribution": ""
+        "digital_distribution": "https://open.spotify.com/intl-ja/artist/4uzAnzFMXarRPOBAG2lIIa"
       },
       {
         "id": 100159,
@@ -22277,7 +22490,7 @@
         "hard": 17,
         "expert": 25,
         "mv_url": "https://www.youtube.com/watch?v=AuVjtPcxlfE",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/IfBBM4"
       },
       {
         "id": 100161,
@@ -22297,7 +22510,7 @@
         "hard": 22,
         "expert": 28,
         "mv_url": "https://www.youtube.com/watch?v=R-ChvjRIKdk",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/0eNXkX"
       },
       {
         "id": 100162,
@@ -22317,7 +22530,7 @@
         "hard": 21,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=bKJefYPsJdk",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/L57I8t"
       },
       {
         "id": 100163,
@@ -22437,7 +22650,7 @@
         "hard": 16,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=uUckK82qZkM",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/GOE4Xp"
       },
       {
         "id": 100169,
@@ -22477,7 +22690,7 @@
         "hard": 21,
         "expert": 28,
         "mv_url": "https://www.youtube.com/watch?v=ozuDe2Wn8Hc",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/8aZXK0"
       },
       {
         "id": 100171,
@@ -22497,7 +22710,7 @@
         "hard": 23,
         "expert": 29,
         "mv_url": "https://www.youtube.com/watch?v=bgwcVkAMV8w",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/gMXyyV"
       },
       {
         "id": 100172,
@@ -22517,7 +22730,7 @@
         "hard": 21,
         "expert": 28,
         "mv_url": "https://www.youtube.com/watch?v=_dpOzpLoIoA",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/YuTc8r"
       },
       {
         "id": 100173,
@@ -22557,7 +22770,7 @@
         "hard": 17,
         "expert": 24,
         "mv_url": "https://www.youtube.com/watch?v=pzUoVO4Lf6o",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/qhweDJ"
       },
       {
         "id": 100175,
@@ -22677,7 +22890,7 @@
         "hard": 16,
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=K18AokpGnBs",
-        "digital_distribution": ""
+        "digital_distribution": "https://cover.lnk.to/qKnGVh"
       },
       {
         "id": 100180,
@@ -22918,6 +23131,86 @@
         "expert": 26,
         "mv_url": "https://www.youtube.com/watch?v=UsENQU490vs",
         "digital_distribution": "https://cover.lnk.to/ChemicalSpark"
+      },
+      {
+        "id": 100192,
+        "music_title": "Dancing Reed",
+        "read": "Dancing Reed",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100192.png",
+        "length": "2:14",
+        "type": "オリジナル",
+        "artist": "ときのそら",
+        "lyrics": "アオワイファイ",
+        "composition": "アオワイファイ",
+        "arrangement": "アオワイファイ",
+        "copyright": "Licensed by Victor Entertaiment, Inc",
+        "score_rate": "ときのそら",
+        "easy": 3,
+        "normal": 11,
+        "hard": 19,
+        "expert": 27,
+        "mv_url": "https://www.youtube.com/watch?v=QUfwN4tGUFA",
+        "digital_distribution": "https://jvcmusic.lnk.to/dancing_reed"
+      },
+      {
+        "id": 100193,
+        "music_title": "フェリシア",
+        "read": "ふぇりしあ",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100193.png",
+        "length": "2:05",
+        "type": "オリジナル",
+        "artist": "AZKi",
+        "lyrics": "なつめ千秋",
+        "composition": "なつめ千秋",
+        "arrangement": "なつめ千秋",
+        "copyright": "",
+        "score_rate": "AZKi",
+        "easy": 3,
+        "normal": 11,
+        "hard": 17,
+        "expert": 24,
+        "mv_url": "https://www.youtube.com/watch?v=Lt7KxY8V4jM",
+        "digital_distribution": "https://cover.lnk.to/Felicia"
+      },
+      {
+        "id": 100194,
+        "music_title": "魔法少女まじかる☆ござる",
+        "read": "まほうしょうじょまじかる☆ござる",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100194.png",
+        "length": "1:45",
+        "type": "オリジナル",
+        "artist": "風真いろは",
+        "lyrics": "園田健太郎",
+        "composition": "園田健太郎",
+        "arrangement": "園田健太郎",
+        "copyright": "",
+        "score_rate": "風真いろは",
+        "easy": 5,
+        "normal": 11,
+        "hard": 18,
+        "expert": 25,
+        "mv_url": "https://www.youtube.com/watch?v=FesEMj456rI",
+        "digital_distribution": "https://cover.lnk.to/MahouShoujoMagicalGOZARU"
+      },
+      {
+        "id": 100195,
+        "music_title": "花言葉",
+        "read": "はなことば",
+        "image": "https://raw.githubusercontent.com/holodrea-wiki/holodreams-member/main/assets/jacket/original/jacketBanner_100195.png",
+        "length": "2:14",
+        "type": "オリジナル",
+        "artist": "ときのそら, AZKi, 風真いろは",
+        "lyrics": "nonoc",
+        "composition": "佐藤純一（fhána）",
+        "arrangement": "佐藤純一（fhána）",
+        "copyright": "",
+        "score_rate": "ときのそら, AZKi, 風真いろは",
+        "easy": 2,
+        "normal": 8,
+        "hard": 16,
+        "expert": 24,
+        "mv_url": "https://www.youtube.com/watch?v=m0hjqPXYl2o",
+        "digital_distribution": ""
       }
     ],
     "globalIcons": {
